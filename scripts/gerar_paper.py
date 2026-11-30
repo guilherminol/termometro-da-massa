@@ -337,7 +337,7 @@ def gerar(n: dict) -> None:
     doc = Document()
     _cfg_doc(doc)
     doc.core_properties.title = "Termômetro da Massa: ABSA por menção com destilação de LLM"
-    doc.core_properties.author = "[Seu nome]"
+    doc.core_properties.author = "Guilhermino Lucas Chaves Araújo"
 
     req = ["v4", "kappa_intra", "regua_flash_v2", "casc_f1", "gold", "gold2", "silver", "linhas_score"]
     faltando = [k for k in req if k not in n]
@@ -347,7 +347,7 @@ def gerar(n: dict) -> None:
 
     _titulo(doc, "Termômetro da Massa: análise de sentimento baseada em aspectos por menção "
                  "em comentários de torcida, com destilação de LLM e cascata professor-aluno")
-    _centro(doc, "[Seu nome]", bold=True, space_after=0)
+    _centro(doc, "Guilhermino Lucas Chaves Araújo", bold=True, space_after=0)
     _centro(doc, "[Instituição], [Disciplina]", space_after=0)
     _centro(doc, "[e-mail], [data]", space_after=12)
 
