@@ -1,0 +1,55 @@
+# CONTRATO DO ANOTADOR (03-01) — CONGELADO (COM RESSALVA) em 2026-09-29 pela
+# decisão D-35 do dono (mold aliases.yaml D-23): tupla google/gemini-2.5-
+# flash-lite @ prompt v4 via transporte chat (envelope 03-AI-SPEC §3 —
+# privacidade POR REQUEST: require_parameters + data_collection deny).
+# Imutável pelo resto da fase: qualquer mudança de model_id/prompt_version =
+# re-rotular do zero (cache MISS integral — regra STATE: nunca misturar
+# anotador no meio do corpus). RESSALVA registrada em
+# docs/evidence/fase3-gate-kappa.md §6 (DECIDIDO: aceitar-ressalva em
+# 2026-09-29 — o limiar 0.75 por classe NÃO foi atingido; melhor κ medido
+# 0.5414 global). A auditoria RIGOR-05 (>= 150 rótulos, 03-06) é a checagem
+# out-of-sample — D-35 REABRE antes do fine-tune se a auditoria contradisser.
+#
+# HISTÓRICO DE TENTATIVAS (anti-clobber T-03D-02 — o κ de cada tentativa fica
+# em logs/audit/kappa-piloto-<model_id>@<prompt_version>.json e no pacote
+# docs/evidence/fase3-gate-kappa.md; tentativas nunca se sobrescrevem):
+# - v1/v2, typesafe/jev-1.13 (trial do dono 2026-09-21, Decisions API alpha;
+#   emenda D-38 bumpou v1 -> v2 ANTES do 1º piloto): gate REPROVADO
+#   (global 0.4685; positivo 0.50 / neutro 0.25 / negativo 0.55).
+# - v3, typesafe/jev-1.13 (decisão D-35 do dono 2026-09-24, opção b — novo
+#   prompt): gate REPROVADO de novo (global 0.4698; positivo 0.4986 / neutro
+#   0.2621 / negativo 0.5455) — iteração de prompt esgotada no primitivo
+#   `choice` do Decisions API.
+# - v4, google/gemini-2.5-flash-lite (TRIAL do FALLBACK DOCUMENTADO — D-35
+#   opção (a), executor por AUSÊNCIA do dono na 2ª falha do gate): transporte
+#   chat (envelope 03-AI-SPEC §3 — privacidade POR REQUEST volta a valer:
+#   extra_body provider.require_parameters + data_collection "deny" em 100%
+#   das chamadas), instruções v3 preservadas e adaptadas ao formato system+
+#   user com response_format json_schema (regra 7: saída JSON {label,
+#   confidence, justificativa} + validação Pydantic client-side, AI-SPEC
+#   §4b). TRIAL — NÃO é o freeze: a decisão do dono permanece AGUARDANDO.
+#   Gate REPROVADO (κ global 0.5414; positivo 0.5599 / neutro 0.3656 /
+#   negativo 0.6249 — 167 discordâncias COM justificativa no pacote).
+# - v5, google/gemini-2.5-flash-lite (3ª correção D-35 — diretriz do DONO
+#   2026-09-29: iterar o eixo ainda não-trialado, o PROMPT sobre o gemini):
+#   instruções v4 preservadas + 3 correções-alvo dos padrões medidos nas
+#   discordâncias v4, com few-shots REAIS do pacote (fragmentos verbatim,
+#   @_anon): grito/apelo emocional ≠ neutro; misto sem contaminação (2
+#   few-shots reais); ironia discreta (dúvida retórica / ">" / negação que
+#   defende). NOTA de overfitting: 2ª iteração de prompt afinada sobre os
+#   MESMOS pares gold — o κ v5 pode estar otimista; checagem out-of-sample
+#   é a auditoria RIGOR-05. TRIAL — NÃO é o freeze.
+#
+# DECISÃO FINAL D-35 (dono, 2026-09-29): aceitar-ressalva — CONGELAR a v4
+# (melhor κ medido: global 0.5414; positivo 0.5599 / neutro 0.3656 / negativo
+# 0.6249; 75,7% de acordo bruto) e prosseguir para o silver em escala (03-05);
+# a escada de 4 tentativas (2 modelos × iterações de prompt) está completa no
+# pacote. O trial v5 acima RESTA como histórico — NÃO congelado; as 707 linhas
+# v5 do cache ficam preservadas em silver_labels.parquet.bak-google-gemini-
+# 2.5-flash-lite@v5 (nunca apagar histórico).
+model_id: google/gemini-2.5-flash-lite        # id usado NO REQUEST — componente da tupla do cache silver (D-24)
+model_version: google/gemini-2.5-flash-lite   # versão devolvida pelo provedor — pinada; AFIRMADA em toda resposta (drift falha ALTO); probe vivo afirma o pin antes do piloto
+transport: chat                               # transporte do fallback documentado D-35 (envelope 03-AI-SPEC §3)
+fallback_model_id: google/gemini-2.5-flash    # degrau restante NÃO-trialado da escada D-35 (upgrade — nunca trialar sem decisão do dono)
+prompt_version: v4                            # CONGELADA (dono, 2026-09-29 — D-35 aceitar-ressalva): instruções v3 adaptadas ao transporte chat + emenda D-38 (regra 6); hash do template no κ report v4; mudar exige re-piloto integral + reabertura do D-35
+cost_cap_usd: 0.50                            # teto de custo por run (guardrail online; ledger por chamada no 03-03)

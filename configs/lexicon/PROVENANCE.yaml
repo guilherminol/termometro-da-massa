@@ -1,0 +1,91 @@
+# Provenance do lexicon vendorado — gate D-44 (docs/evidence/fase4-gate-d44-ladder.md §6)
+# Degrau 1 do ladder (RIGOR-07). Rota CITAR-SEM-REDISTRIBUIR (§7.1/§7.2 do
+# pacote): nenhuma licença exibida pela fonte oficial na data ⇒ o .txt do
+# lexicon NÃO entra no git (.gitignore: configs/lexicon/*.txt) — este YAML
+# versionado é a trilha auditável da fonte ao número.
+arquivo: oplexicon-v3.txt
+versao: "3.0"
+fonte_oficial: http://ontolp.inf.pucrs.br/Recursos/downloads/OpLexicon/oplexicon_v3.0.zip
+fonte_oficial_status: >-
+  FORA DO AR na data do depósito (2026-11-04): HTTP 522 (origin fora) em
+  http e https, 4 tentativas com backoff (§7.1 do pacote); a página oficial
+  do OpLexicon (inf.pucrs.br/linatural) responde HTTP 200 mas NÃO exibe
+  licença — o download direto da fonte oficial não era automatizável na data.
+fonte_deposito: https://raw.githubusercontent.com/sillasgonzaga/lexiconPT/master/data-raw/oplexicon_v3.0.zip
+fonte_deposito_natureza: >-
+  zip arquivado no data-raw do pacote CRAN lexiconPT (sillasgonzaga/lexiconPT,
+  oplexicon_v3.0.zip de jan/2014), com a ESTRUTURA OFICIAL da distribuição:
+  oplexicon_v3.0/lexico_v3.0.txt + README original (revisão das linguistas
+  Aline A. Vanin e Denise Hogetop; campo classificação de polaridade M/A).
+  O README original está copiado e versionado ao lado (README-oplexicon-v3.txt).
+espelhos_verificados:
+  - https://raw.githubusercontent.com/sillasgonzaga/lexiconPT/master/data-raw/oplexicon_v3.0.zip
+  - https://raw.githubusercontent.com/marlovss/OpLexicon/master/lexico_v3.0.txt
+  - https://raw.githubusercontent.com/lucasbrandao4770/OpLexicon-HashConvert/master/base_de_dados.txt
+verificacao_integridade: >-
+  3 fontes independentes conferidas BYTE A BYTE idênticas (sha256 idêntico
+  nas 3; 602.727 bytes; 32.191 linhas) — decisão do dono (2026-11-04) aprovou
+  USAR o espelho triplo-verificado AGORA, com a ressalva documentada do
+  servidor oficial fora do ar (adendo §7.2 do pacote D-44).
+baixado_em: 2026-11-04
+baixado_por: dono
+sha256: bbc69030343384b3abf3aae0707920fc556af0f6c84f6ed27dfbc66668049b08
+tamanho_bytes: 602727
+linhas: 32191
+licenca: >-
+  NENHUMA licença exibida na página oficial na data (2026-11-04, §7.1 do
+  pacote) — sem confirmação de permissão de redistribuição ⇒ rota
+  citar-sem-redistribuir: o arquivo fica FORA do git e o degrau roda da
+  cópia local depositada; a citação acadêmica abaixo é a exigida pela página.
+citacao:
+  - 'Souza, M.; Vieira, R. "Sentiment Analysis on Twitter Data for Portuguese Language", PROPOR 2012'
+  - 'Souza, M.; Vieira, R.; Busetti, D.; Chishman, R.; Alves, I. M. "Construction of a Portuguese Opinion Lexicon from multiple resources", STIL 2011'
+citacao_fonte: >-
+  citações exigidas pela página oficial do OpLexicon (VERBATIM da página,
+  trilha §7.1 do pacote D-44) — substituem a provisória WebMedia 2019 da §2;
+  o relatório da Fase 6 cita verbatim.
+conversao: >-
+  extração do zip oficial (oplexicon_v3.0/lexico_v3.0.txt) SEM alteração de
+  conteúdo — texto plano como distribuído; encoding observado utf-8 (sem
+  BOM, sem CR); nenhuma edição de linha/termo; nome local oplexicon-v3.txt
+  para o caminho do vendor (o conteúdo é o lexico_v3.0.txt oficial byte a byte).
+formato: >-
+  CSV por vírgula, 4 campos por linha: termo,classificação,polaridade,origem
+  (ex.: "zunir,vb,1,A"); sem linha de cabeçalho; polaridade ∈ {-1,0,1};
+  origem ∈ {A,M} (A = automático, M = revisão manual dos linguistas);
+  classes observadas: adj/vb/n/htag/emot/adv e compostas; SEM convenção de
+  comentário (linhas com # são termos hashtag — parser não engole nada).
+distribuicao_oficial:
+  polaridade:
+    negativo: 14569
+    neutro: 9002
+    positivo: 8620
+  origem:
+    automatico_A: 28028
+    revisado_manual_M: 4163
+duplicatas_conflitantes:
+  termos: 26
+  resolucao: >-
+    propriedade REAL da distribuição oficial (mesma superfície com classe
+    morfológica diferente e polaridade divergente — ex.: auxiliar vb 0/adj -1,
+    parlamentar vb 1/adj -1). Regra determinística do parser (docstring de
+    carregar_lexicon, pins em tests/test_train_lexicon.py): entrada M prefere
+    A (a revisão manual é o sinal mais forte dentro do próprio arquivo);
+    origem empatada (A×A ou M×M) → ÚLTIMA ocorrência no arquivo. Resultado
+    medido no depósito: 32.112 termos únicos (14.544 neg / 8.977 neu /
+    8.591 pos após resolução) — contagem declarada, nunca silêncio.
+readme_original: README-oplexicon-v3.txt
+decisao_dono: >-
+  D-44 (2026-11-04): opção oplexicon-cardiffnlp (degrau 1 = OpLexicon v3.x;
+  degrau 2 = cardiffnlp/twitter-xlm-roberta-base-sentiment) + regra §4 do
+  degrau aprovada como escrita; no depósito do vendor, o dono aprovou
+  explicitamente USAR o espelho triplo-verificado com a ressalva do servidor
+  oficial fora do ar (adendo §7.2 do pacote).
+reverificacao_hook: >-
+  QUANDO o servidor oficial da PUCRS (ontolp.inf.pucrs.br) voltar ao ar:
+  baixar o oplexicon_v3.0.zip OFICIAL e conferir o sha256 do lexico_v3.0.txt
+  contra bbc69030343384b3abf3aae0707920fc556af0f6c84f6ed27dfbc66668049b08 —
+  DIVERGÊNCIA INVALIDA O DEGRAU: re-pontuar data/predictions/ladder-lexico
+  .parquet e re-abrir o registro no pacote D-44 antes de qualquer uso em
+  relatório da banca (o verify do plano re-calcula o sha256 do arquivo
+  vendorado contra este YAML a cada execução).

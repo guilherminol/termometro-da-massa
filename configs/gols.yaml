@@ -1,0 +1,66 @@
+# Gols por partida — fonte: worldfootball.net (match-report por partida),
+# coletado em 2026-11-25 via navegador. Placar de cada linha confere com
+# configs/matches.yaml (16/16). `time`: atletico | adversario. `contra: true`
+# = gol contra. `pen: true` = pênalti. `falta: true` = falta direta.
+# assist = último passador quando informado pela fonte.
+partidas:
+  2026-08-29-brasileirao-vitoria-casa:
+    - {minuto: "25", autor: Thiago Borbas, time: atletico, assist: Reinier}
+    - {minuto: "63", autor: Reinier, time: atletico}
+    - {minuto: "87", autor: Erick, time: adversario}
+  2026-09-01-copadobrasil-cruzeiro-casa:
+    - {minuto: "29", autor: Kaio Jorge, time: adversario, pen: true}
+    - {minuto: "77", autor: Victor Hugo, time: atletico, assist: Fred}
+    - {minuto: "88", autor: Fred, time: atletico, assist: Victor Hugo}
+  2026-09-05-brasileirao-saopaulo-fora:
+    - {minuto: "66", autor: Luciano, time: adversario, assist: Artur}
+    - {minuto: "68", autor: Iago, time: adversario}
+  2026-09-09-sulamericana-santos-fora:
+    - {minuto: "31", autor: Willian Arão, time: adversario, assist: Gabriel Barbosa}
+    - {minuto: "68", autor: Christian Oliva, time: adversario, assist: Gabriel Barbosa}
+  2026-09-12-brasileirao-fluminense-casa:
+    - {minuto: "60", autor: Reinier, time: atletico, assist: Tomás Cuello}
+    - {minuto: "63", autor: Tomás Cuello, time: atletico}
+    - {minuto: "80", autor: Vitor Fernandes, time: atletico, assist: Mateo Cassierra}
+    - {minuto: "90", autor: Rodrigo Castillo, time: adversario, assist: K. Serna}
+  2026-09-16-sulamericana-santos-casa:
+    - {minuto: "1", autor: Bernard, time: atletico, assist: Fred}
+    - {minuto: "20", autor: Reinier, time: atletico, assist: Fred}
+    - {minuto: "29", autor: Lyanco, time: adversario, contra: true}
+    - {minuto: "41", autor: Reinier, time: atletico, assist: Renan Lodi}
+    - {minuto: "72", autor: Gabriel Barbosa, time: adversario, assist: Arthur Melo}
+    - {minuto: "90+2", autor: Tomás Cuello, time: atletico, assist: Kevin Castaño}
+  2026-09-19-brasileirao-chapecoense-casa:
+    - {minuto: "43", autor: Túlio Oliveira, time: adversario}
+    - {minuto: "68", autor: Mateo Cassierra, time: atletico, assist: Bernard}
+  2026-10-03-brasileirao-bragantino-casa:
+    - {minuto: "18", autor: Bernard, time: atletico}
+  2026-10-08-brasileirao-athletico-pr-fora:
+    - {minuto: "8", autor: Kerwin Vargas, time: adversario, assist: Gilberto}
+    - {minuto: "27", autor: Bernard, time: atletico, falta: true, assist: Tomás Pérez}
+    - {minuto: "90+3", autor: Kevin Viveros, time: adversario}
+    - {minuto: "90+7", autor: Lyanco, time: atletico, assist: Thiago Borbas}
+  2026-10-11-brasileirao-santos-casa:
+    - {minuto: "88", autor: Gabriel Barbosa, time: adversario, assist: Philippe Coutinho}
+    - {minuto: "90+1", autor: Vitor Hugo, time: atletico}
+    - {minuto: "90+7", autor: Thiago Borbas, time: atletico, assist: Alan Minda}
+  2026-10-14-sulamericana-torque-ida-casa:
+    - {minuto: "37", autor: Reinier, time: atletico, assist: Victor Hugo}
+    - {minuto: "42", autor: Bernard, time: atletico, assist: Reinier}
+    - {minuto: "80", autor: Thiago Borbas, time: atletico, assist: Renan Lodi}
+  2026-10-17-brasileirao-coritiba-casa:
+    - {minuto: "78", autor: Igor Gomes, time: atletico, assist: Natanael}
+  2026-10-21-sulamericana-torque-volta-fora:
+    - {minuto: "89", autor: Kevin Silva, time: adversario, assist: J. Quintana}
+    - {minuto: "90+4", autor: Gary Kagelmacher, time: adversario}
+  2026-10-26-brasileirao-flamengo-fora:
+    - {minuto: "7", autor: Bernard, time: atletico, assist: Ángelo Preciado}
+    - {minuto: "34", autor: Gonzalo Plata, time: adversario, assist: G. Varela}
+    - {minuto: "41", autor: Giorgian de Arrascaeta, time: adversario, assist: Samuel Lino}
+    - {minuto: "59", autor: Renan Lodi, time: atletico, assist: Victor Hugo}
+    - {minuto: "90+9", autor: Jorge Carrascal, time: adversario, pen: true}
+  2026-10-29-brasileirao-cruzeiro-casa:
+    - {minuto: "4", autor: Kaio Jorge, time: adversario, assist: K. Arroyo}
+  2026-11-01-copadobrasil-gremio-fora:
+    - {minuto: "10", autor: Carlos Vinícius, time: adversario, assist: Wéverton}
+    - {minuto: "46", autor: Erick Noriega, time: adversario, assist: João Pedro}

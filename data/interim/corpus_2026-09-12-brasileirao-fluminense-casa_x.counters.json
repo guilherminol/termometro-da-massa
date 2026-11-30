@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-09-12-brasileirao-fluminense-casa",
+  "source": "x",
+  "coletados": 302,
+  "relevantes": 260,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 0,
+    "sem_texto_utilizavel": 0,
+    "lang_nao_pt": 42
+  },
+  "lang_ausente": 0
+}

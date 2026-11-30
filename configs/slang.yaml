@@ -1,0 +1,10 @@
+# RASCUNHO — léxico de gírias (D-15). DOCUMENTO DE APOIO: alimenta as
+# diretrizes de anotação v1 (D-26) e a tabela de casos difíceis do relatório
+# (plano 02-04). NUNCA é aplicado como transformação de texto — text_norm não
+# substitui gíria (injetaria interpretação antes da anotação).
+#
+# Validável via termometro.aliases.load_slang_lexicon().
+slang:
+  bagre: jogador ruim, que erra jogadas fáceis
+  kkk: risada — pode ser gracejo ou ironia, conforme o contexto da frase
+  craque: jogador muito acima da média

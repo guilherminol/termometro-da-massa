@@ -1,0 +1,62 @@
+{
+ "fine-tunado v1": {
+  "macro_f1_v2": 0.5091,
+  "por_classe": {
+   "positivo": 0.3043,
+   "neutro": 0.4277,
+   "negativo": 0.7951
+  },
+  "n": 687
+ },
+ "fine-tunado pos×2": {
+  "macro_f1_v2": 0.5684,
+  "por_classe": {
+   "positivo": 0.4884,
+   "neutro": 0.4133,
+   "negativo": 0.8035
+  },
+  "n": 687
+ },
+ "fine-tunado v2 (auditoria)": {
+  "macro_f1_v2": 0.5695,
+  "por_classe": {
+   "positivo": 0.5402,
+   "neutro": 0.4019,
+   "negativo": 0.7662
+  },
+  "n": 687
+ },
+ "fine-tunado v3 (silver GLM)": {
+  "macro_f1_v2": 0.5202,
+  "por_classe": {
+   "positivo": 0.5566,
+   "neutro": 0.2256,
+   "negativo": 0.7785
+  },
+  "n": 687
+ },
+ "fine-tunado v4 (rewrite+split)": {
+  "macro_f1_v2": 0.5996,
+  "por_classe": {
+   "positivo": 0.6275,
+   "neutro": 0.3611,
+   "negativo": 0.8102
+  },
+  "n": 687
+ },
+ "professor GLM flash": {
+  "erro": "'label'"
+ },
+ "gpt-oss-120b trial": {
+  "erro": "'label'"
+ },
+ "ensemble CV v4": {
+  "macro_f1_v2": 0.5937,
+  "por_classe": {
+   "positivo": 0.6306,
+   "neutro": 0.3556,
+   "negativo": 0.795
+  },
+  "n": 687
+ }
+}

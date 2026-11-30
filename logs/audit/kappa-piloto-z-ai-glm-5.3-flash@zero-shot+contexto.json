@@ -1,0 +1,62 @@
+{
+ "piloto": "z-ai/glm-5.3-flash@zero-shot+contexto",
+ "data": "2026-11-25T12:58:52.009796+00:00",
+ "n_com_classe": 704,
+ "kappa_global": 0.6163487738419619,
+ "kappa_por_classe": {
+  "positivo": 0.6880733944954128,
+  "neutro": 0.38101635975657944,
+  "negativo": 0.6936802973977696
+ },
+ "macro_f1_v1": 0.6989819323231253,
+ "f1_por_classe_v1": {
+  "positivo": 0.7696476964769647,
+  "neutro": 0.4472049689440994,
+  "negativo": 0.880093131548312
+ },
+ "macro_f1_fatia_dificil_v1": 0.6613144002468566,
+ "n_fatia_dificil": 256,
+ "macro_f1_v2": 0.7270549608813416,
+ "matriz_v1": [
+  [
+   142,
+   11,
+   23
+  ],
+  [
+   27,
+   36,
+   38
+  ],
+  [
+   23,
+   7,
+   378
+  ]
+ ],
+ "baseline_zero_shot": {
+  "macro_f1": 0.6986915577522034,
+  "kappa_global": 0.6202477461409351,
+  "f1_por_classe": {
+   "positivo": 0.7595628415300546,
+   "neutro": 0.44571428571428573,
+   "negativo": 0.8907975460122699
+  },
+  "macro_f1_fatia_dificil_v1": null
+ },
+ "delta_macro_f1_v1_vs_baseline": 0.0002903745709219585,
+ "custo_total_usd": 0.001235,
+ "falhas": 2,
+ "detalhes_falhas": [
+  {
+   "mention_id": "a200cc061654a4cb",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "f116e0bd2b7f1f09",
+   "erro": "label não reconhecido"
+  }
+ ],
+ "duracao_min": 0.7,
+ "ablação": "instrução mínima idêntica ao zero-shot + 1 frase ironia-via-contexto + bloco de contexto (placar só pós-jogo, gols, posição)"
+}

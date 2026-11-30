@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-10-29-brasileirao-cruzeiro-casa",
+  "source": "instagram",
+  "coletados": 30,
+  "relevantes": 19,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 1,
+    "sem_texto_utilizavel": 10,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 19
+}

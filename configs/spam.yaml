@@ -1,0 +1,20 @@
+# RASCUNHO — config de spam/promoção (D-17). O filtro em si entra no plano
+# 02-02; este arquivo é o insumo pré-existente validável via
+# termometro.aliases.load_spam_config().
+#
+# SALVAGUARDA DO USUÁRIO (pinada em D-17): hashtag de campanha da torcida
+# NUNCA é sinal de spam — os padrões miram FORMATO promocional (link + sorteio,
+# "siga de volta"), nunca campanha orgânica do momento. Todo bloqueio é
+# auditável por contador nomeado no funil (spam_promocional).
+#
+# O terceiro formato nomeado pela D-17 ("texto idêntico repetido da mesma conta
+# na partida") é POLÍTICA de near-duplicate por author_hash + texto (D-18) —
+# implementação no 02-02, não é regex deste arquivo.
+patterns:
+  - name: sorteio_com_link
+    regex: "(?i)(sorteio|sorteia|sorteando|participem)[^\\n]*(https?://|www\\.)"
+  - name: link_com_sorteio
+    regex: "(?i)(https?://|www\\.)[^\\n]*(sorteio|sorteia|sorteando)"
+  - name: siga_de_volta
+    regex: "(?i)siga\\s+(de\\s+)?volta|follow\\s+back"
+allowlist: []  # ex.: campanha orgânica do momento — "[VamoGalo](hashtag protegida)"

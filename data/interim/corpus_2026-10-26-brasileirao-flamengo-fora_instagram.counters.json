@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-10-26-brasileirao-flamengo-fora",
+  "source": "instagram",
+  "coletados": 30,
+  "relevantes": 25,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 0,
+    "sem_texto_utilizavel": 5,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 25
+}

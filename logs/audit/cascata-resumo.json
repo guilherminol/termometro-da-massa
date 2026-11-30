@@ -1,0 +1,82 @@
+{
+ "taxa_escalada": 0.2,
+ "n_mencoes": 3341,
+ "escaladas": 669,
+ "mudaram_de_classe": 302,
+ "sem_professor_disponivel": 0,
+ "n_linhas_score": 305,
+ "delta_medio": -0.31,
+ "delta_abs_medio": 0.757,
+ "maiores_movimentos": [
+  {
+   "match_id": "2026-09-05-brasileirao-saopaulo-fora",
+   "player_slug": "alexsander",
+   "score_base": 5.0,
+   "score_casc": -5.0,
+   "delta": -10.0
+  },
+  {
+   "match_id": "2026-10-21-sulamericana-torque-volta-fora",
+   "player_slug": "vitao",
+   "score_base": 5.0,
+   "score_casc": -5.0,
+   "delta": -10.0
+  },
+  {
+   "match_id": "2026-09-12-brasileirao-fluminense-casa",
+   "player_slug": "caua-soares",
+   "score_base": -5.0,
+   "score_casc": 5.0,
+   "delta": 10.0
+  },
+  {
+   "match_id": "2026-10-03-brasileirao-bragantino-casa",
+   "player_slug": "alexsander",
+   "score_base": 5.0,
+   "score_casc": -5.0,
+   "delta": -10.0
+  },
+  {
+   "match_id": "2026-09-19-brasileirao-chapecoense-casa",
+   "player_slug": "gabriel-delfim",
+   "score_base": 5.0,
+   "score_casc": -5.0,
+   "delta": -10.0
+  },
+  {
+   "match_id": "2026-11-01-copadobrasil-gremio-fora",
+   "player_slug": "caua-soares",
+   "score_base": -5.0,
+   "score_casc": 5.0,
+   "delta": 10.0
+  },
+  {
+   "match_id": "2026-10-14-sulamericana-torque-ida-casa",
+   "player_slug": "maycon",
+   "score_base": 5.0,
+   "score_casc": 0.0,
+   "delta": -5.0
+  },
+  {
+   "match_id": "2026-10-29-brasileirao-cruzeiro-casa",
+   "player_slug": "victor-hugo",
+   "score_base": 0.0,
+   "score_casc": -5.0,
+   "delta": -5.0
+  },
+  {
+   "match_id": "2026-10-03-brasileirao-bragantino-casa",
+   "player_slug": "borbas",
+   "score_base": 5.0,
+   "score_casc": 0.0,
+   "delta": -5.0
+  },
+  {
+   "match_id": "2026-09-19-brasileirao-chapecoense-casa",
+   "player_slug": "natanael",
+   "score_base": 0.0,
+   "score_casc": -5.0,
+   "delta": -5.0
+  }
+ ]
+}

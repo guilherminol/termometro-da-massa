@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-10-08-brasileirao-athletico-pr-fora",
+  "source": "instagram",
+  "coletados": 1124,
+  "relevantes": 1054,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 7,
+    "sem_texto_utilizavel": 63,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 1054
+}

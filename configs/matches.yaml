@@ -1,0 +1,1123 @@
+salt_note: match_id é slug imutável; nunca renomear depois de coletado
+matches:
+- match_id: 2026-09-12-brasileirao-fluminense-casa
+  date: '2026-09-12'
+  opponent: Fluminense
+  venue: casa
+  result: V
+  score: 3x1
+  competition: Brasileirão
+  fixture_id: sofascore:15235474
+  kickoff_local: '2026-09-12T16:00:00-03:00'
+  collection_window:
+    start: '2026-09-12T14:00:00-03:00'
+    end: '2026-09-13T14:00:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2098878053413769631
+      kind: pos_jogo
+    - url: https://x.com/Atletico/status/2098834037590696000
+      kind: escalacao
+    instagram:
+    - url: https://www.instagram.com/p/DdM5GUMs38Q/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    x:
+    - cache_key: c1fd1e6ec56e
+      post: https://x.com/Atletico/status/2098878053413769631
+      kind: pos_jogo
+      run_id: uhVhhqEZDJk2ggbii
+      n_items: 10
+      usage_total_usd: 0.004
+      cached: false
+    - cache_key: 10d06a3707a9
+      post: https://x.com/Atletico/status/2098878053413769631
+      kind: pos_jogo
+      run_id: pXBZoHbEesag2evtw
+      n_items: 10
+      usage_total_usd: 0.004
+      cached: false
+    - cache_key: 003ebcbb1e03
+      post: https://x.com/Atletico/status/2098878053413769631
+      kind: pos_jogo
+      run_id: Xmo6kEmMw5g00wOcR
+      n_items: 10
+      usage_total_usd: 0.004
+      cached: false
+    - cache_key: 0179f43bd2d4
+      post: https://x.com/Atletico/status/2098878053413769631
+      kind: pos_jogo
+      run_id: ggYLjMNeclVPnDxfZ
+      n_items: 60
+      usage_total_usd: 0.015
+      cached: false
+    - cache_key: d47fe0056b3a
+      post: https://x.com/Atletico/status/2098878053413769631
+      kind: pos_jogo
+      run_id: F0CuAyCgqr3n0WEJv
+      n_items: 134
+      usage_total_usd: 0.005
+      cached: true
+    - cache_key: ef53c26da091
+      post: https://x.com/Atletico/status/2098878053413769631
+      kind: pos_jogo
+      run_id: eV2vv1i0rB6Om5NCz
+      n_items: 134
+      usage_total_usd: 0.025
+      cached: false
+    - cache_key: 4cb1ae82874a
+      post: https://x.com/Atletico/status/2098834037590696000
+      kind: escalacao
+      run_id: ndntvcihnrRoNnRk0
+      n_items: 168
+      usage_total_usd: 0.015
+      cached: false
+    instagram:
+    - cache_key: ed5c69c8f656
+      post: https://www.instagram.com/p/DdM5GUMs38Q/
+      kind: pos_jogo
+      run_id: EZLLtrloGsGYZUrqS
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: f8a9fd260690
+      post: https://www.instagram.com/p/DdM5GUMs38Q/
+      kind: pos_jogo
+      run_id: sdTub6wgkxVaRQhtK
+      n_items: 22
+      usage_total_usd: 0.009500000000000001
+      cached: false
+    - cache_key: 79ad8fa1f343
+      post: https://www.instagram.com/p/DdM5GUMs38Q/
+      kind: pos_jogo
+      run_id: ebEnurz4uyUDj3lBk
+      n_items: 5
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 5879b36cf7ce
+      post: https://www.instagram.com/p/DdM5GUMs38Q/
+      kind: pos_jogo
+      run_id: EmKDBUf4S8pMkpSVm
+      n_items: 83
+      usage_total_usd: 0.0505
+      cached: true
+- match_id: 2026-09-09-sulamericana-santos-fora
+  date: '2026-09-09'
+  opponent: Santos
+  venue: fora
+  result: D
+  score: 0-2
+  competition: Sul-Americana
+  fixture_id: null
+  kickoff_local: '2026-09-09T19:00:00-03:00'
+  collection_window:
+    start: '2026-09-09T17:00:00-03:00'
+    end: '2026-09-10T17:00:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2097836214141190446
+      kind: pos_jogo
+    - url: https://x.com/Atletico/status/2097787098820472951
+      kind: escalacao
+    instagram: []
+  limits:
+    max_items_total: 1000
+  collection:
+    x:
+    - cache_key: 862f0c9e9c7f
+      post: https://x.com/Atletico/status/2097836214141190446
+      kind: pos_jogo
+      run_id: jHtBTxcnsPGdy9awz
+      n_items: 500
+      usage_total_usd: 0.115
+      cached: false
+    - cache_key: 9cfacd7782c9
+      post: https://x.com/Atletico/status/2097787098820472951
+      kind: escalacao
+      run_id: Q4zX8zmN3kRNbzB31
+      n_items: 200
+      usage_total_usd: 0.025
+      cached: false
+    instagram: []
+- match_id: 2026-09-05-brasileirao-saopaulo-fora
+  date: '2026-09-05'
+  opponent: São Paulo
+  venue: fora
+  result: D
+  score: 0-2
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-09-05T18:30:00-03:00'
+  collection_window:
+    start: '2026-09-05T16:30:00-03:00'
+    end: '2026-09-06T16:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2096379812520603771
+      kind: pos_jogo
+    - url: https://x.com/Atletico/status/2096335090741588253
+      kind: escalacao
+    instagram: []
+  limits:
+    max_items_total: 1000
+  collection:
+    x:
+    - cache_key: ba3911b34842
+      post: https://x.com/Atletico/status/2096379812520603771
+      kind: pos_jogo
+      run_id: TaRG06T8K9eDerHSP
+      n_items: 60
+      usage_total_usd: 0.01
+      cached: false
+    - cache_key: 73e4ed84c83f
+      post: https://x.com/Atletico/status/2096335090741588253
+      kind: escalacao
+      run_id: NLkI3KaMzohNLR5c4
+      n_items: 18
+      usage_total_usd: 0.0
+      cached: false
+    instagram: []
+- match_id: 2026-09-01-copadobrasil-cruzeiro-casa
+  date: '2026-09-01'
+  opponent: Cruzeiro
+  venue: casa
+  result: V
+  score: 2-1
+  competition: Copa do Brasil
+  fixture_id: null
+  kickoff_local: '2026-09-01T21:00:00-03:00'
+  collection_window:
+    start: '2026-09-01T19:00:00-03:00'
+    end: '2026-09-02T19:00:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2094970752864854072
+      kind: pos_jogo
+    - url: https://x.com/Atletico/status/2094924002733031933
+      kind: escalacao
+    instagram: []
+  limits:
+    max_items_total: 1000
+  collection:
+    x:
+    - cache_key: 48d42133ddd9
+      post: https://x.com/Atletico/status/2094970752864854072
+      kind: pos_jogo
+      run_id: EOaaEYPYKQlxPGsOv
+      n_items: 47
+      usage_total_usd: 0.01175
+      cached: false
+    - cache_key: 0b49118e32a1
+      post: https://x.com/Atletico/status/2094924002733031933
+      kind: escalacao
+      run_id: Yz3PbwJ3v5s14ygaS
+      n_items: 49
+      usage_total_usd: 0.0
+      cached: false
+    instagram: []
+- match_id: 2026-08-29-brasileirao-vitoria-casa
+  date: '2026-08-29'
+  opponent: Vitória
+  venue: casa
+  result: V
+  score: 2-1
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-08-29T18:30:00-03:00'
+  collection_window:
+    start: '2026-08-29T16:30:00-03:00'
+    end: '2026-08-30T16:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2093842103457517594
+      kind: pos_jogo
+    - url: https://x.com/Atletico/status/2093798341608181810
+      kind: escalacao
+    instagram: []
+  limits:
+    max_items_total: 1000
+  collection:
+    x:
+    - cache_key: dd8913086adc
+      post: https://x.com/Atletico/status/2093842103457517594
+      kind: pos_jogo
+      run_id: gNnQrzVbImd4q9GZ6
+      n_items: 54
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: 76376a97beda
+      post: https://x.com/Atletico/status/2093798341608181810
+      kind: escalacao
+      run_id: 8BdDwZhFSSsc6B9zw
+      n_items: 29
+      usage_total_usd: 0.00725
+      cached: false
+    instagram: []
+- match_id: 2026-09-16-sulamericana-santos-casa
+  date: '2026-09-16'
+  opponent: Santos
+  venue: casa
+  result: V
+  score: 4-2
+  competition: Sul-Americana
+  fixture_id: null
+  kickoff_local: '2026-09-16T19:00:00-03:00'
+  collection_window:
+    start: '2026-09-16T17:00:00-03:00'
+    end: '2026-09-17T17:00:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2100324759472926936
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2100377256220586427
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DdXLDQ_Gvas/
+      kind: escalacao
+    - url: https://www.instagram.com/p/DdXi194stIC/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    x:
+    - cache_key: 6a12f3180c17
+      post: https://x.com/Atletico/status/2100324759472926936
+      kind: escalacao
+      run_id: gM3ZBokbYJQgHZdEd
+      n_items: 316
+      usage_total_usd: 0.035
+      cached: false
+    - cache_key: 99480e452478
+      post: https://x.com/Atletico/status/2100377256220586427
+      kind: pos_jogo
+      run_id: kF0em9Y1pzPDgUo5f
+      n_items: 274
+      usage_total_usd: 0.02
+      cached: false
+    instagram:
+    - cache_key: 8c365ce41a5b
+      post: https://www.instagram.com/p/DdXLDQ_Gvas/
+      kind: escalacao
+      run_id: KXPSvPiYC2RUOHLBx
+      n_items: 2
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 8b101b719b0a
+      post: https://www.instagram.com/p/DdXi194stIC/
+      kind: pos_jogo
+      run_id: ppuoy1nM7dMDfLAMs
+      n_items: 99
+      usage_total_usd: 0.0845
+      cached: false
+- match_id: 2026-09-19-brasileirao-chapecoense-casa
+  date: '2026-09-19'
+  opponent: Chapecoense
+  venue: casa
+  result: E
+  score: 1x1
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-09-19T16:00:00-03:00'
+  collection_window:
+    start: '2026-09-19T14:00:00-03:00'
+    end: '2026-09-20T16:00:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2101370750858862613
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2101414744145977806
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/Dde602Vmj99/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: 3687a726d87e
+      post: https://www.instagram.com/p/Dde602Vmj99/
+      kind: pos_jogo
+      run_id: j5PJp9XlsCpohdRIT
+      n_items: 1
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: e6730cdc503e
+      post: https://www.instagram.com/p/Dde602Vmj99/
+      kind: pos_jogo
+      run_id: C8GQuSWwhL7vozYz3
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: 636070a93c2a
+      post: https://www.instagram.com/p/Dde602Vmj99/
+      kind: pos_jogo
+      run_id: DzLoopLGm67uUjBML
+      n_items: 1500
+      usage_total_usd: 3.3971
+      cached: false
+    x:
+    - cache_key: 14c859e7aa94
+      post: https://x.com/Atletico/status/2101370750858862613
+      kind: escalacao
+      run_id: YQR6ppLEetFcb5jGf
+      n_items: 20
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: f33bf966a068
+      post: https://x.com/Atletico/status/2101414744145977806
+      kind: pos_jogo
+      run_id: 444R9p6E8s9tIAidp
+      n_items: 19
+      usage_total_usd: 0.0
+      cached: true
+- match_id: 2026-10-03-brasileirao-bragantino-casa
+  date: '2026-10-03'
+  opponent: RB Bragantino
+  venue: casa
+  result: V
+  score: 1x0
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-10-03T18:30:00-03:00'
+  collection_window:
+    start: '2026-10-03T16:30:00-03:00'
+    end: '2026-10-04T18:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2106481943407718864
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2106547467109941677
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DeC6-r2GubS/
+      kind: escalacao
+    - url: https://www.instagram.com/p/DeDPqlCMxeu/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: 737188ee4a42
+      post: https://www.instagram.com/p/DeC6-r2GubS/
+      kind: escalacao
+      run_id: jxyad15w6aldDT12U
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 6cd8c3ac2fa7
+      post: https://www.instagram.com/p/DeDPqlCMxeu/
+      kind: pos_jogo
+      run_id: NWoTdFbgGrQYygwiV
+      n_items: 1
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 8f8bc03b1ecc
+      post: https://www.instagram.com/p/DeC6-r2GubS/
+      kind: escalacao
+      run_id: KMqofmgJHhqZxxp4W
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: 5ebb1de579fe
+      post: https://www.instagram.com/p/DeDPqlCMxeu/
+      kind: pos_jogo
+      run_id: BDa7fkdndjvPIrj9n
+      n_items: 15
+      usage_total_usd: 0.027000000000000003
+      cached: false
+    - cache_key: e35c792b1287
+      post: https://www.instagram.com/p/DeC6-r2GubS/
+      kind: escalacao
+      run_id: PoWbGu8yUHgdWn6zK
+      n_items: 351
+      usage_total_usd: 0.7958
+      cached: false
+    - cache_key: 0520b0fd79f1
+      post: https://www.instagram.com/p/DeDPqlCMxeu/
+      kind: pos_jogo
+      run_id: MfSNCpKDi6gNTVnSo
+      n_items: 750
+      usage_total_usd: 1.7158
+      cached: false
+    x:
+    - cache_key: b6d3b46805cd
+      post: https://x.com/Atletico/status/2106481943407718864
+      kind: escalacao
+      run_id: P5BIdsDf8uDo13rN4
+      n_items: 13
+      usage_total_usd: 0.005200000000000001
+      cached: true
+    - cache_key: e7da48f6be37
+      post: https://x.com/Atletico/status/2106547467109941677
+      kind: pos_jogo
+      run_id: qBGRY47ZM2ePFYxyf
+      n_items: 2
+      usage_total_usd: 0.0
+      cached: true
+- match_id: 2026-10-08-brasileirao-athletico-pr-fora
+  date: '2026-10-08'
+  opponent: Athletico-PR
+  venue: fora
+  result: E
+  score: 2x2
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-10-08T19:30:00-03:00'
+  collection_window:
+    start: '2026-10-08T17:30:00-03:00'
+    end: '2026-10-09T19:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2108316563392590239
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2108363069504336168
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DeP9SOsmnxK/
+      kind: escalacao
+    - url: https://www.instagram.com/p/DeQSgS1swCb/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: 8c193a77990a
+      post: https://www.instagram.com/p/DeP9SOsmnxK/
+      kind: escalacao
+      run_id: i7ldBvJchqCF4jDrU
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: d20375e9cfa5
+      post: https://www.instagram.com/p/DeQSgS1swCb/
+      kind: pos_jogo
+      run_id: 5GP6Bg3SQMoMMQzME
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 22151ece86c0
+      post: https://www.instagram.com/p/DeP9SOsmnxK/
+      kind: escalacao
+      run_id: LKgVj40DK8QJOFIVJ
+      n_items: 15
+      usage_total_usd: 0.0351
+      cached: false
+    - cache_key: f6ac16f185fd
+      post: https://www.instagram.com/p/DeQSgS1swCb/
+      kind: pos_jogo
+      run_id: Yu1ai1nSonS8VWWbo
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: 5deb84e1f293
+      post: https://www.instagram.com/p/DeP9SOsmnxK/
+      kind: escalacao
+      run_id: 6HSFHcsSOyNIt8ACf
+      n_items: 374
+      usage_total_usd: 0.828
+      cached: false
+    - cache_key: 2a900426d43a
+      post: https://www.instagram.com/p/DeQSgS1swCb/
+      kind: pos_jogo
+      run_id: X6KAwoRhkFkmx0exr
+      n_items: 750
+      usage_total_usd: 1.6997
+      cached: false
+    x:
+    - cache_key: 625f90de827a
+      post: https://x.com/Atletico/status/2108316563392590239
+      kind: escalacao
+      run_id: rCBC58JJUlgthGR2t
+      n_items: 7
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: 11b956e2afb8
+      post: https://x.com/Atletico/status/2108363069504336168
+      kind: pos_jogo
+      run_id: dooc0ok2dYVH6EXmq
+      n_items: 20
+      usage_total_usd: 0.0
+      cached: true
+- match_id: 2026-10-11-brasileirao-santos-casa
+  date: '2026-10-11'
+  opponent: Santos
+  venue: casa
+  result: V
+  score: 2x1
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-10-11T16:30:00-03:00'
+  collection_window:
+    start: '2026-10-11T14:30:00-03:00'
+    end: '2026-10-12T16:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2109343283423957012
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2109433994697638059
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DeXQI68moPG/
+      kind: escalacao
+    - url: https://www.instagram.com/p/DeXlrI4sG6G/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: 8e77b9484e56
+      post: https://www.instagram.com/p/DeXQI68moPG/
+      kind: escalacao
+      run_id: 3oX07bO15k8A5Pmgs
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: baa6831920fe
+      post: https://www.instagram.com/p/DeXlrI4sG6G/
+      kind: pos_jogo
+      run_id: O9YpcwdZasfBwWhGH
+      n_items: 1
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: d04f6ccef13c
+      post: https://www.instagram.com/p/DeXQI68moPG/
+      kind: escalacao
+      run_id: RQClAd75KryxTC9pI
+      n_items: 15
+      usage_total_usd: 0.0189
+      cached: false
+    - cache_key: b1458626340c
+      post: https://www.instagram.com/p/DeXlrI4sG6G/
+      kind: pos_jogo
+      run_id: G8a8guty1s0bUNhdp
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: a090e6ab83a3
+      post: https://www.instagram.com/p/DeXQI68moPG/
+      kind: escalacao
+      run_id: sUeoXGoaizz1y1vKV
+      n_items: 397
+      usage_total_usd: 0.8993
+      cached: false
+    - cache_key: 9b05d458c8e0
+      post: https://www.instagram.com/p/DeXlrI4sG6G/
+      kind: pos_jogo
+      run_id: sgepJz2GD5pw2pRTQ
+      n_items: 750
+      usage_total_usd: 1.6859
+      cached: false
+    x:
+    - cache_key: 4ffa94795c35
+      post: https://x.com/Atletico/status/2109343283423957012
+      kind: escalacao
+      run_id: RLFD2fZFBst5pI1Xe
+      n_items: 19
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: 572f659dc6b3
+      post: https://x.com/Atletico/status/2109433994697638059
+      kind: pos_jogo
+      run_id: eiy15vxyyWVytx81B
+      n_items: 5
+      usage_total_usd: 0.0
+      cached: true
+- match_id: 2026-10-14-sulamericana-torque-ida-casa
+  date: '2026-10-14'
+  opponent: Montevideo City Torque
+  venue: casa
+  result: V
+  score: 3x0
+  competition: Sul-Americana
+  fixture_id: null
+  kickoff_local: '2026-10-14T19:00:00-03:00'
+  collection_window:
+    start: '2026-10-14T17:00:00-03:00'
+    end: '2026-10-15T19:00:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2110470904836980847
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2110565427772624988
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DefQ3SCGp3R/
+      kind: escalacao
+    - url: https://www.instagram.com/p/Defm3Lqs40r/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: 643d72434055
+      post: https://www.instagram.com/p/DefQ3SCGp3R/
+      kind: escalacao
+      run_id: RjXLz3fpnZ4Ofsj32
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 05cdcf1ab0e5
+      post: https://www.instagram.com/p/Defm3Lqs40r/
+      kind: pos_jogo
+      run_id: RHKIA5nrz3llaZfDt
+      n_items: 1
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 13279a294fa1
+      post: https://www.instagram.com/p/DefQ3SCGp3R/
+      kind: escalacao
+      run_id: qjy8ygt5Gn0MbBvLq
+      n_items: 15
+      usage_total_usd: 0.027000000000000003
+      cached: false
+    - cache_key: fedc8f49f35d
+      post: https://www.instagram.com/p/Defm3Lqs40r/
+      kind: pos_jogo
+      run_id: e4bWT0PKjzpFm8YNp
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: 1cfc564dfd7f
+      post: https://www.instagram.com/p/DefQ3SCGp3R/
+      kind: escalacao
+      run_id: N8n41ScneeC2mw2u6
+      n_items: 750
+      usage_total_usd: 1.6974
+      cached: false
+    - cache_key: ab98d28ac2c2
+      post: https://www.instagram.com/p/Defm3Lqs40r/
+      kind: pos_jogo
+      run_id: XLjqRjq66pe5KOm1q
+      n_items: 750
+      usage_total_usd: 1.6928
+      cached: false
+    x:
+    - cache_key: 64f47723f6d0
+      post: https://x.com/Atletico/status/2110470904836980847
+      kind: escalacao
+      run_id: Vt7y8jeAlxwq4pNBK
+      n_items: 12
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: dcf22a15b03f
+      post: https://x.com/Atletico/status/2110565427772624988
+      kind: pos_jogo
+      run_id: gSoZyiwL6WrjbXBBE
+      n_items: 1
+      usage_total_usd: 0.0
+      cached: true
+- match_id: 2026-10-17-brasileirao-coritiba-casa
+  date: '2026-10-17'
+  opponent: Coritiba
+  venue: casa
+  result: V
+  score: 1x0
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-10-17T18:30:00-03:00'
+  collection_window:
+    start: '2026-10-17T16:30:00-03:00'
+    end: '2026-10-18T18:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2111555373526389098
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2111612299903402155
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/Dem-FSxmkPX/
+      kind: escalacao
+    - url: https://www.instagram.com/p/DenSbwgsTX7/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: ec0a4ff8f09a
+      post: https://www.instagram.com/p/Dem-FSxmkPX/
+      kind: escalacao
+      run_id: MHYGbGYlN0XGQ13wY
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 35c583c75f7e
+      post: https://www.instagram.com/p/DenSbwgsTX7/
+      kind: pos_jogo
+      run_id: f07LkYM8nraAvwVtu
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 55b99c434ca6
+      post: https://www.instagram.com/p/Dem-FSxmkPX/
+      kind: escalacao
+      run_id: L1OPqqkQYqG1T90Rd
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: fab685bb7d76
+      post: https://www.instagram.com/p/DenSbwgsTX7/
+      kind: pos_jogo
+      run_id: 9YVlHKwM4wg2xOvUL
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: f01b7108d5a8
+      post: https://www.instagram.com/p/Dem-FSxmkPX/
+      kind: escalacao
+      run_id: hTbGldmFfbnTp3xJn
+      n_items: 492
+      usage_total_usd: 1.1293
+      cached: false
+    - cache_key: 69a3b0c4d9d7
+      post: https://www.instagram.com/p/DenSbwgsTX7/
+      kind: pos_jogo
+      run_id: kS0fkmv6ScsRJAGTH
+      n_items: 750
+      usage_total_usd: 1.7204
+      cached: false
+    x:
+    - cache_key: d1895f875492
+      post: https://x.com/Atletico/status/2111555373526389098
+      kind: escalacao
+      run_id: EHASWKZbUadOgQ5s5
+      n_items: 8
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: cf207f2d894b
+      post: https://x.com/Atletico/status/2111612299903402155
+      kind: pos_jogo
+      run_id: tal4wwpohzjghDByL
+      n_items: 3
+      usage_total_usd: 0.0
+      cached: true
+- match_id: 2026-10-21-sulamericana-torque-volta-fora
+  date: '2026-10-21'
+  opponent: Montevideo City Torque
+  venue: fora
+  result: D
+  score: '0x2'
+  competition: Sul-Americana
+  fixture_id: null
+  kickoff_local: '2026-10-21T18:30:00-03:00'
+  collection_window:
+    start: '2026-10-21T16:30:00-03:00'
+    end: '2026-10-22T18:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2113008894738076000
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2113057112507240657
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DexTGO1mj7t/
+      kind: escalacao
+    - url: https://www.instagram.com/p/Dexo2E_Gnng/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: 02e3e35fe985
+      post: https://www.instagram.com/p/DexTGO1mj7t/
+      kind: escalacao
+      run_id: cc0IeTWGS9Kx2DdCF
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: 05ef80abc91a
+      post: https://www.instagram.com/p/Dexo2E_Gnng/
+      kind: pos_jogo
+      run_id: OJGRuN7mJiUEFtslF
+      n_items: 1
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: a6a4418c095d
+      post: https://www.instagram.com/p/DexTGO1mj7t/
+      kind: escalacao
+      run_id: jyZBbCe2M9zX25Ko8
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: 116d1be0306c
+      post: https://www.instagram.com/p/Dexo2E_Gnng/
+      kind: pos_jogo
+      run_id: IEvzwHKSmCoTNK0Gj
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    x:
+    - cache_key: 8c46a9b7f89e
+      post: https://x.com/Atletico/status/2113008894738076000
+      kind: escalacao
+      run_id: hbngCDGmiXc26P5fY
+      n_items: 12
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: 289d348bdbf5
+      post: https://x.com/Atletico/status/2113057112507240657
+      kind: pos_jogo
+      run_id: ffNCkNPyyeRlZGFTe
+      n_items: 43
+      usage_total_usd: 0.0
+      cached: true
+- match_id: 2026-10-26-brasileirao-flamengo-fora
+  date: '2026-10-26'
+  opponent: Flamengo
+  venue: fora
+  result: D
+  score: 2x3
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-10-26T20:00:00-03:00'
+  collection_window:
+    start: '2026-10-26T18:00:00-03:00'
+    end: '2026-10-27T20:00:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2114839505966436521
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2114884882480402752
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/De-Ti2bmiEo/
+      kind: escalacao
+    - url: https://www.instagram.com/p/De-obonsxd7/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: 609f9afc93cc
+      post: https://www.instagram.com/p/De-Ti2bmiEo/
+      kind: escalacao
+      run_id: 5jyai0N2R3rYEUDhv
+      n_items: 1
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: eb0dc9732f1b
+      post: https://www.instagram.com/p/De-obonsxd7/
+      kind: pos_jogo
+      run_id: kYEfjhD9mKK7AEYSp
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: c3eb4317ad86
+      post: https://www.instagram.com/p/De-Ti2bmiEo/
+      kind: escalacao
+      run_id: RJrQZhNYfCjtarxQp
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: b92c0fc2bdb4
+      post: https://www.instagram.com/p/De-obonsxd7/
+      kind: pos_jogo
+      run_id: 8HmnFuAr4aKQFDHlD
+      n_items: 15
+      usage_total_usd: 0.0378
+      cached: false
+    x:
+    - cache_key: 6d7183f5306d
+      post: https://x.com/Atletico/status/2114839505966436521
+      kind: escalacao
+      run_id: 79dMnFf8r0CAM7Esg
+      n_items: 18
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: 3b31d4a47c2f
+      post: https://x.com/Atletico/status/2114884882480402752
+      kind: pos_jogo
+      run_id: 8U4Bbf2hajoGzAf9N
+      n_items: 500
+      usage_total_usd: 0.136
+      cached: true
+- match_id: 2026-10-29-brasileirao-cruzeiro-casa
+  date: '2026-10-29'
+  opponent: Cruzeiro
+  venue: casa
+  result: D
+  score: '0x1'
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-10-29T19:30:00-03:00'
+  collection_window:
+    start: '2026-10-29T17:30:00-03:00'
+    end: '2026-10-30T19:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2115919133762351226
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2115965264160514098
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DfF-gHLGhm7/
+      kind: escalacao
+    - url: https://www.instagram.com/p/DfGTc1TGjQh/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    instagram:
+    - cache_key: ec7800752989
+      post: https://www.instagram.com/p/DfF-gHLGhm7/
+      kind: escalacao
+      run_id: SEcvAVH7SQ4KMh0UB
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: ddc25fcdf632
+      post: https://www.instagram.com/p/DfGTc1TGjQh/
+      kind: pos_jogo
+      run_id: 0bPVYEEg7nZutZPGb
+      n_items: 0
+      usage_total_usd: 0.0005
+      cached: false
+    - cache_key: e3925eefb38a
+      post: https://www.instagram.com/p/DfF-gHLGhm7/
+      kind: escalacao
+      run_id: dmTakBAYRV6dWcd9u
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    - cache_key: cb856cb689de
+      post: https://www.instagram.com/p/DfGTc1TGjQh/
+      kind: pos_jogo
+      run_id: 14VdmkcCHLAqN2KzP
+      n_items: 15
+      usage_total_usd: 0.0
+      cached: false
+    x:
+    - cache_key: 052c5688e0a2
+      post: https://x.com/Atletico/status/2115919133762351226
+      kind: escalacao
+      run_id: 4wfgDncZQ2XqV8pkq
+      n_items: 100
+      usage_total_usd: 0.0
+      cached: true
+    - cache_key: b0dedb78c2b2
+      post: https://x.com/Atletico/status/2115965264160514098
+      kind: pos_jogo
+      run_id: MewFz4UqNOeaIRiR7
+      n_items: 435
+      usage_total_usd: 0.14400000000000002
+      cached: true
+- match_id: 2026-11-01-copadobrasil-gremio-fora
+  date: '2026-11-01'
+  opponent: Grêmio
+  venue: fora
+  result: D
+  score: '0x2'
+  competition: Copa do Brasil
+  fixture_id: null
+  kickoff_local: '2026-11-01T18:30:00-03:00'
+  collection_window:
+    start: '2026-11-01T16:30:00-03:00'
+    end: '2026-11-02T18:30:00-03:00'
+  posts:
+    x:
+    - url: https://x.com/Atletico/status/2116991239597814197
+      kind: escalacao
+    - url: https://x.com/Atletico/status/2117036830365561265
+      kind: pos_jogo
+    instagram:
+    - url: https://www.instagram.com/p/DfNmCsFGiG9/
+      kind: escalacao
+    - url: https://www.instagram.com/p/DfN61wamg57/
+      kind: pos_jogo
+  limits:
+    max_items_total: 1000
+  collection:
+    x:
+    - cache_key: ccd21c0b5e77
+      post: https://x.com/Atletico/status/2116991239597814197
+      kind: escalacao
+      run_id: Pln8NqVMUoOl60QpN
+      n_items: 198
+      usage_total_usd: 0.048
+      cached: true
+    - cache_key: 1cf77e5ee6f7
+      post: https://x.com/Atletico/status/2117036830365561265
+      kind: pos_jogo
+      run_id: alkHlBQ5hbqJjWcVm
+      n_items: 500
+      usage_total_usd: 0.152
+      cached: true
+- match_id: 2026-11-04-brasileirao-botafogo-fora
+  date: '2026-11-04'
+  opponent: Botafogo
+  venue: fora
+  result: D
+  score: '0x1'
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-11-04T21:30:00-03:00'
+  collection_window: {start: '2026-11-04T19:00:00-03:00', end: '2026-11-05T19:00:00-03:00'}
+  posts: {x: [], instagram: []}
+  limits: {max_items_total: 1000}
+  collection: {x: [], instagram: []}
+- match_id: 2026-11-07-copadobrasil-gremio-casa
+  date: '2026-11-07'
+  opponent: Grêmio
+  venue: casa
+  result: E
+  score: '1x1'
+  competition: Copa do Brasil
+  fixture_id: null
+  kickoff_local: '2026-11-07T18:00:00-03:00'
+  collection_window: {start: '2026-11-07T16:00:00-03:00', end: '2026-11-08T16:00:00-03:00'}
+  posts: {x: [], instagram: []}
+  limits: {max_items_total: 1000}
+  collection: {x: [], instagram: []}
+- match_id: 2026-11-14-brasileirao-mirassol-fora
+  date: '2026-11-14'
+  opponent: Mirassol
+  venue: fora
+  result: E
+  score: '0x0'
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-11-14T18:30:00-03:00'
+  collection_window: {start: '2026-11-14T16:00:00-03:00', end: '2026-11-15T16:00:00-03:00'}
+  posts: {x: [], instagram: []}
+  limits: {max_items_total: 1000}
+  collection: {x: [], instagram: []}
+- match_id: 2026-11-21-sulamericana-boca-final-neutro
+  date: '2026-11-21'
+  opponent: Boca Juniors
+  venue: campo-neutro
+  result: D
+  score: '0x2'
+  competition: Sul-Americana
+  fixture_id: null
+  kickoff_local: '2026-11-21T19:30:00-03:00'
+  collection_window: {start: '2026-11-21T17:00:00-03:00', end: '2026-11-22T17:00:00-03:00'}
+  posts: {x: [], instagram: []}
+  limits: {max_items_total: 1000}
+  collection: {x: [], instagram: []}
+- match_id: 2026-11-25-brasileirao-corinthians-casa
+  date: '2026-11-25'
+  opponent: Corinthians
+  venue: casa
+  result: E
+  score: '1x1'
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-11-25T20:00:00-03:00'
+  collection_window: {start: '2026-11-25T18:00:00-03:00', end: '2026-11-26T18:00:00-03:00'}
+  posts: {x: [], instagram: []}
+  limits: {max_items_total: 1000}
+  collection: {x: [], instagram: []}
+- match_id: 2026-11-29-brasileirao-vasco-casa
+  date: '2026-11-29'
+  opponent: Vasco da Gama
+  venue: casa
+  result: ''
+  score: ''
+  competition: Brasileirão
+  fixture_id: null
+  kickoff_local: '2026-11-29T19:30:00-03:00'
+  collection_window: {start: '2026-11-29T17:30:00-03:00', end: '2026-11-30T17:30:00-03:00'}
+  posts: {x: [], instagram: []}
+  limits: {max_items_total: 1000}
+  collection: {x: [], instagram: []}

@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-09-12-brasileirao-fluminense-casa",
+  "source": "instagram",
+  "coletados": 123,
+  "relevantes": 114,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 0,
+    "sem_texto_utilizavel": 9,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 114
+}

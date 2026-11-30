@@ -1,0 +1,80 @@
+{
+ "piloto": "z-ai/glm-5.3-flash@zero-shot",
+ "data": "2026-11-16T20:58:39.378376+00:00",
+ "n_com_classe": 688,
+ "kappa_global": 0.6202477461409351,
+ "kappa_por_classe": {
+  "positivo": 0.6726608202943372,
+  "neutro": 0.3654584870497851,
+  "negativo": 0.7323214660418269
+ },
+ "macro_f1": 0.6986915577522034,
+ "f1_por_classe": {
+  "positivo": 0.7595628415300546,
+  "neutro": 0.44571428571428573,
+  "negativo": 0.8907975460122699
+ },
+ "matriz": [
+  [
+   139,
+   20,
+   16
+  ],
+  [
+   29,
+   39,
+   26
+  ],
+  [
+   21,
+   15,
+   363
+  ]
+ ],
+ "custo_total_usd": 0.015072,
+ "falhas": 19,
+ "detalhes_falhas": [
+  {
+   "mention_id": "0332627172801d2c",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "174e5abcb5541996",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "1969bfe0ab140247",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "1c7bf2392bb0c0de",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "3105f8f21977203e",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "33a13c278e4ba4e8",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "38c6ac963bd6cb47",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "444c44977c0637c5",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "4c3d6d460b7a1a4f",
+   "erro": "label não reconhecido"
+  },
+  {
+   "mention_id": "54f4ecda2adba047",
+   "erro": "label não reconhecido"
+  }
+ ],
+ "duracao_min": 6.1,
+ "gate": "κ por classe >= 0.75 (D-35)"
+}

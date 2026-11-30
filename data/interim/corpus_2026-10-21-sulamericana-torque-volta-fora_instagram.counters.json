@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-10-21-sulamericana-torque-volta-fora",
+  "source": "instagram",
+  "coletados": 118,
+  "relevantes": 102,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 2,
+    "sem_texto_utilizavel": 14,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 102
+}

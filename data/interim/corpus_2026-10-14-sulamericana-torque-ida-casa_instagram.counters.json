@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-10-14-sulamericana-torque-ida-casa",
+  "source": "instagram",
+  "coletados": 1500,
+  "relevantes": 1257,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 5,
+    "sem_texto_utilizavel": 238,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 1257
+}

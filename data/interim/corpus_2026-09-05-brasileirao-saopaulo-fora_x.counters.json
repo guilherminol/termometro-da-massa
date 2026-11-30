@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-09-05-brasileirao-saopaulo-fora",
+  "source": "x",
+  "coletados": 78,
+  "relevantes": 73,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 0,
+    "sem_texto_utilizavel": 0,
+    "lang_nao_pt": 5
+  },
+  "lang_ausente": 0
+}

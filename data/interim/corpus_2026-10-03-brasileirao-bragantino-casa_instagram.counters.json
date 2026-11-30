@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-10-03-brasileirao-bragantino-casa",
+  "source": "instagram",
+  "coletados": 1101,
+  "relevantes": 956,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 8,
+    "sem_texto_utilizavel": 137,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 956
+}

@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-09-16-sulamericana-santos-casa",
+  "source": "x",
+  "coletados": 590,
+  "relevantes": 480,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 3,
+    "sem_texto_utilizavel": 0,
+    "lang_nao_pt": 107
+  },
+  "lang_ausente": 0
+}

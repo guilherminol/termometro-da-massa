@@ -1,0 +1,38 @@
+# Posição dos jogadores — fonte: worldfootball.net/teams/te163/atletico-mineiro/squad
+# (elenco 2026), coletado em 2026-11-25 via navegador. `posicao` usa as seções
+# do próprio site (Goalkeeper/Defence/Midfield/Forward → goleiro/defesa/meio/
+# ataque). Slugs SEM entrada confirmada (base/adversário) ficam de fora —
+# NÃO inventamos posição. Categoria `tecnico` para o treinador.
+jogadores:
+  everson: {posicao: goleiro, camisa: 22}
+  gabriel-delfim: {posicao: goleiro, camisa: 1}
+  robert: {posicao: goleiro, camisa: 31}
+  leo-duarte: {posicao: defesa}
+  lyanco: {posicao: defesa, camisa: 13}
+  natanael: {posicao: defesa, camisa: 2}
+  preciado: {posicao: defesa, camisa: 23}
+  lodi: {posicao: defesa, camisa: 6}
+  vitor-hugo: {posicao: defesa, camisa: 14}
+  pascini: {posicao: defesa, camisa: 36}
+  alexsander: {posicao: meio, camisa: 5}
+  castano: {posicao: meio, camisa: 15}
+  cisse: {posicao: meio, camisa: 39}
+  dudu: {posicao: meio, camisa: 92}
+  alan-franco: {posicao: meio, camisa: 21}
+  fred: {posicao: meio, camisa: 7}
+  scarpa: {posicao: meio, camisa: 10}
+  igor-gomes: {posicao: meio, camisa: 17}
+  indio: {posicao: meio, camisa: 38}
+  maycon: {posicao: meio, camisa: 8}
+  perez: {posicao: meio, camisa: 25}
+  reinier: {posicao: meio, camisa: 19}
+  victor-hugo: {posicao: meio, camisa: 30}
+  bernard: {posicao: ataque, camisa: 11}
+  borbas: {posicao: ataque}
+  cassierra: {posicao: ataque, camisa: 9}
+  cuello: {posicao: ataque, camisa: 28}
+  minda: {posicao: ataque, camisa: 27}
+  eduardo-dominguez: {categoria: tecnico}
+# sem posição confirmada (fora do elenco no site): caua-soares, pedro-cobra,
+# tressoldi, vitao (adversário), ex-arana, ex-deyverson, ex-hulk (ex/atual de
+# outro clube), ronaldinho (sem classe no silver), arbitro, cruzeiro (clube)

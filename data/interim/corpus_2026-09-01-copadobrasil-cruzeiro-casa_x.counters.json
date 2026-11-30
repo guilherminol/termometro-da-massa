@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-09-01-copadobrasil-cruzeiro-casa",
+  "source": "x",
+  "coletados": 96,
+  "relevantes": 81,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 0,
+    "sem_texto_utilizavel": 0,
+    "lang_nao_pt": 15
+  },
+  "lang_ausente": 0
+}

@@ -1,0 +1,43 @@
+{
+  "nome": "intra",
+  "gerado_em": "2026-09-29T21:13:24Z",
+  "tupla": null,
+  "template_sha256": "4104d1f79e0a1d618ed22ab75f8c3adad757f71c9eb2845b561dd19a1ac87317",
+  "n_pares": 100,
+  "kappa_global": 0.8688647433495691,
+  "kappa_por_classe": {
+    "positivo": 0.8441558441558441,
+    "neutro": 0.7161778618732262,
+    "negativo": 0.9575551782682513
+  },
+  "n_por_classe": {
+    "positivo": {
+      "lado_a": 25,
+      "lado_b": 27
+    },
+    "neutro": {
+      "lado_a": 13,
+      "lado_b": 11
+    },
+    "negativo": {
+      "lado_a": 62,
+      "lado_b": 62
+    }
+  },
+  "limiar": 0.75,
+  "passou": false,
+  "alinhamento": {
+    "passada1": 708,
+    "passada2": 100,
+    "comuns": 100,
+    "fora_do_kappa_sem_classe": 0,
+    "intervalo_dias": {
+      "min": 5.9247453703703705,
+      "max": 7.988252314814815
+    }
+  },
+  "intervalo_dias": 7.983055555555556,
+  "limitacao": "projeto individual; κ intra-anotador (test-retest) — McHugh 2012; Abercrombie et al. 2023",
+  "regra_intervalo": "D-30: >= 7 dias entre passadas",
+  "avisos": []
+}

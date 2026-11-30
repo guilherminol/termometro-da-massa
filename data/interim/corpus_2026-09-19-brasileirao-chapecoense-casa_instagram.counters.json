@@ -1,0 +1,13 @@
+{
+  "match_id": "2026-09-19-brasileirao-chapecoense-casa",
+  "source": "instagram",
+  "coletados": 1500,
+  "relevantes": 1225,
+  "descartes": {
+    "dedupe_comment_id": 0,
+    "near_dup_autor_texto": 217,
+    "sem_texto_utilizavel": 58,
+    "lang_nao_pt": 0
+  },
+  "lang_ausente": 1225
+}

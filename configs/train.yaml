@@ -1,0 +1,40 @@
+# CONTRATO DE TREINO DA FASE 4 (04-02, PIPE-05) — validado por pydantic em
+# termometro/train/schema.py ANTES de qualquer uso (load_train_config, mold
+# annotate/schema.py load_annotator_config).
+#
+# model_version congela SÓ após o gate D-41 do 04-06 (pacote de decisão com
+# matriz, métricas por classe, erros reais, comparação do ladder — mold
+# D-35): o nome que a Fase 5 consome é ESTE campo; muda a cada treino
+# aprovado. O re-treino v2 do FINAL vs Boca é quick task de dezembro com
+# runbook (D-39). A tupla do anotador (configs/annotator.yaml) é IMUTÁVEL e
+# NUNCA é tocada por este config — treino consome o silver congelado da v4
+# (D-35 aceitar-ressalva; re-gate 2026-11-03 aprovou, κ 0.8597).
+#
+# seed_treino É A MESMA constante SEED_TREINO de train/split.py (04-01) —
+# uma única fonte de verdade de seed; a igualdade é pinada por teste
+# (tests/test_train_schema.py). Dividir por partida, cap da dominante e
+# downsample determinístico consomem esta seed (mesmos insumos + seed →
+# mesmo dataset byte a byte).
+#
+# base_model é o BERTimbau CASED (neuralmind/bert-base-portuguese-cased, MIT,
+# brWaC) — do_lower_case=False OBRIGATÓRIO na tokenização do Colab (04-04):
+# sem lowercase, sem remoção de acento/emoji no texto de treino (D-12..14;
+# anti-padrão #1 do STACK).
+model_version: bertimbau-base-ft-silver-v1   # vira DIRETÓRIO em data/models/ — sem espaço/separador (schema recusa)
+base_model: neuralmind/bert-base-portuguese-cased
+seed_treino: 20261103                        # == SEED_TREINO (train/split.py, 04-01) — pinada por teste
+fator_cap: 1.3                               # cap da classe dominante SÓ no treino (ordem contratual split → cap → pesos)
+test_size_grupo: 0.25                        # proporção de partidas de VALIDAÇÃO (grupos arredondam p/ cima: 14 → 4)
+max_len: 128                                 # tokenizador do Colab; p99 de PALAVRAS vai no spec do dataset (proxy local — A6)
+hparams:                                     # canônicos do Pattern 3 da pesquisa (dataset pequeno + T4 free)
+  learning_rate: 2.0e-05
+  num_train_epochs: 4                        # early stopping corta antes (patience 3)
+  per_device_train_batch_size: 16
+  per_device_eval_batch_size: 32
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  fp16: true                                 # T4
+  eval_steps: 50
+  save_steps: 50                             # DEVE ser múltiplo de eval_steps (docs Trainer — validado no schema)
+  save_total_limit: 3
+  early_stopping_patience: 3                 # metric_for_best_model=f1_macro no notebook (04-04)

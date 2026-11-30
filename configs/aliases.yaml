@@ -1,0 +1,370 @@
+# CONGELADO em 2026-09-17 pelo gate D-23 (decisão do dono) — imutável pelo
+# resto da fase: 02-02/02-03 consomem este arquivo (handles → whitelist D-22;
+# aliases → extração) e qualquer mudança exige re-executar extração e funil.
+#
+# Fontes do elenco 2026 (pesquisadas a pedido do dono, as duas batem):
+#   - atletico.com.br/futebol/masculino/elenco/ (site oficial, ordem por posição)
+#   - pt.wikipedia.org — Predefinição:Elenco Clube Atlético Mineiro (numeração +
+#     nomes completos)
+#
+# Decisões do dono registradas no gate (rastreabilidade em
+# docs/evidence/alias-candidates.md):
+#   D-23/A5: "vitão" = o zagueiro da camisa 40 (o garoto da base, 18 anos) —
+#     confirmado explicitamente pelo dono. `ambiguous: true` MANTIDO: a colisão
+#     de escrita com Vitor Hugo (zagueiro #14) é real nos comentários e a
+#     decisão fina é da anotação (D-20), nunca do extrator.
+#   D-23: "Alan" = geralmente Alan Franco (volante) — mapeado para alan-franco
+#     COM `ambiguous: true` ("geralmente" = ambiguidade real com Alan Minda).
+#   D-23: Hulk, Deyverson e Arana SAÍRAM do clube (ausentes do elenco oficial
+#     2026) → bloco nao_pontuavel com kind: ex-jogador — menções existem no
+#     corpus mas não são pontuáveis.
+#   D-23/A4: handles verificados 3/32 — Everson @goleiroeverson, Scarpa
+#     @gustavoscarpa10, Bernard @bernard. Demais perfis com handles: [] —
+#     handle ausente = menção via @handle continua MASCARADA (direção segura:
+#     never guess a handle).
+#
+# Regra de ouro (validada por termometro.aliases.load_aliases() ANTES de
+# qualquer uso): um apelido mapeia para NO MÁXIMO um perfil — duplicado entre
+# perfis é erro de configuração nomeando o apelido e os dois slugs. O congelado
+# respeita: "Alan" só no alan-franco; "Victor Hugo" só no victor-hugo (fold
+# distingue victor ≠ vitor); "Vitão" só no vitao.
+#
+# EMENDA D-36 (2026-09-21, decisão do dono): o treinador Eduardo Dominguez
+# entra como entidade PONTUÁVEL (position: tecnico) — reabertura pontual do
+# freeze D-23.Variante B (decidida no gate RIGOR-02): as palavras genéricas
+# técnico/treinador TAMBÉM mapeiam o nosso treinador, com ambiguous: true
+# (D-20 — anotador julga pelo contexto; treinador adversário → sem_classe no
+# app). Emenda exige re-executar extração, funil e rebuild do gold manifest
+# (mention_id das linhas de jogadores é estável; anotações do dono preservadas;
+# anotações em linhas do antigo bloco genérico viram órfãs registradas).
+players:
+  # ── Goleiros ──────────────────────────────────────────────────────────────
+  - slug: gabriel-delfim
+    name: Gabriel Delfim
+    position: goleiro
+    aliases:
+      - Gabriel Delfim
+      - Gabriel
+      - Delfim
+    handles: []
+    # A6: "Gabriel" é nome próprio genérico — super-marcação custa tempo de
+    # anotador, sub-marcação envenena score por jogador (D-20).
+    ambiguous: true
+  - slug: everson
+    name: Everson Felipe Marques Pires
+    position: goleiro
+    aliases:
+      - Everson
+      - Éverson
+    handles:
+      - "@goleiroeverson"
+    ambiguous: false
+  - slug: robert
+    name: Robert
+    position: goleiro
+    aliases:
+      - Robert
+    handles: []
+    ambiguous: true   # nome único curto, genérico (A6)
+  - slug: pedro-cobra
+    name: Pedro Cobra
+    position: goleiro
+    aliases:
+      - Pedro Cobra
+    handles: []
+    ambiguous: false
+  # ── Zagueiros ─────────────────────────────────────────────────────────────
+  - slug: leo-duarte
+    name: Leonardo Campos Duarte da Silva
+    position: zagueiro
+    aliases:
+      - Léo Duarte
+      - Leo Duarte
+    handles: []
+    ambiguous: false
+  - slug: tressoldi
+    name: Ruan Tressoldi
+    position: zagueiro
+    aliases:
+      - Tressoldi
+      - Ruan Tressoldi
+    handles: []
+    ambiguous: false
+  - slug: lyanco
+    name: Lyanco
+    position: zagueiro
+    aliases:
+      - Lyanco
+      - lymanco
+    handles: []
+    ambiguous: false
+  - slug: vitor-hugo
+    name: Vitor Hugo Franchescoli de Souza
+    position: zagueiro
+    aliases:
+      - Vitor Hugo
+      - VH
+    handles: []
+    ambiguous: false
+  - slug: vitao
+    name: Vitão
+    position: zagueiro
+    aliases:
+      - Vitão
+      - Vitao
+    handles: []
+    # D-23: dono confirmou — é o camisa 40 (o garoto da base, 18 anos). Flag
+    # MANTIDA pela colisão de escrita com Vitor Hugo nos comentários (D-20).
+    ambiguous: true
+  # ── Laterais ──────────────────────────────────────────────────────────────
+  - slug: natanael
+    name: Natanael Moreira Milouski
+    position: lateral
+    aliases:
+      - Natanael
+      - Satanael
+    handles: []
+    ambiguous: false
+  - slug: lodi
+    name: Renan Lodi
+    position: lateral
+    aliases:
+      - Lodi
+      - Renan Lodi
+    handles: []
+    ambiguous: false
+  - slug: preciado
+    name: Ángelo Preciado
+    position: lateral
+    aliases:
+      - Preciado
+      - Ángelo Preciado
+      - Angelo Preciado
+    handles: []
+    ambiguous: false
+  - slug: pascini
+    name: Kauã Pascini
+    position: lateral
+    aliases:
+      - Pascini
+      - pacini
+      - pasini
+      - Kauã Pascini
+    handles: []
+    ambiguous: false
+  # ── Meio-campo ────────────────────────────────────────────────────────────
+  - slug: alexsander
+    name: Alexsander Christian Gomes da Costa
+    position: meio-campo
+    aliases:
+      - Alexsander
+      - Chalexander
+    handles: []
+    ambiguous: false
+  - slug: fred
+    name: Frederico Rodrigues Santos
+    position: meio-campo
+    aliases:
+      - Fred
+    handles: []
+    ambiguous: false
+  - slug: maycon
+    name: Maycon de Andrade Barberan
+    position: meio-campo
+    aliases:
+      - Maycon
+    handles: []
+    ambiguous: false
+  - slug: scarpa
+    name: Gustavo Scarpa
+    position: meio-campo
+    aliases:
+      - Scarpa
+      - Gustavo Scarpa
+      - Scarpinha
+    handles:
+      - "@gustavoscarpa10"
+    ambiguous: false
+  - slug: bernard
+    name: Bernard Anício Caldeira Duarte
+    position: meio-campo
+    aliases:
+      - Bernard
+    handles:
+      - "@bernard"
+    ambiguous: false
+  - slug: castano
+    name: Kevin Castaño
+    position: meio-campo
+    aliases:
+      - Castaño
+      - Castano
+      - Kevin Castaño
+      - Castanho
+    handles: []
+    ambiguous: false
+  - slug: igor-gomes
+    name: Igor Gomes
+    position: meio-campo
+    aliases:
+      - Igor Gomes
+      - Igor
+    handles: []
+    # A6: "Igor" é nome próprio genérico — decisão fina é da anotação (D-20).
+    ambiguous: true
+  - slug: reinier
+    name: Reinier
+    position: meio-campo
+    aliases:
+      - Reinier
+      - Chalenier
+    handles: []
+    ambiguous: false
+  - slug: alan-franco
+    name: Alan Steven Franco Palma
+    position: meio-campo
+    aliases:
+      - Alan Franco
+      - Alan
+      - Franco
+    handles: []
+    # D-23: dono — "geralmente é sobre o Alan Franco" — colisão real com Alan
+    # Minda; por isso "Alan" NÃO entra no perfil do Minda (unicidade do alias).
+    ambiguous: true
+  - slug: perez
+    name: Tomás Perez
+    position: meio-campo
+    aliases:
+      - Perez
+      - Tomás Perez
+      - Tomas Perez
+    handles: []
+    ambiguous: false
+  - slug: victor-hugo
+    name: Victor Hugo Gomes Silva
+    position: meio-campo
+    aliases:
+      - Victor Hugo
+    handles: []
+    ambiguous: false   # distinto de vitor-hugo pós-fold (victor ≠ vitor)
+  - slug: indio
+    name: Índio
+    position: meio-campo
+    aliases:
+      - Índio
+      - Indio
+    handles: []
+    ambiguous: true    # palavra genérica do futebol brasileiro (A6)
+  - slug: cisse
+    name: Mamady Cissé
+    position: meio-campo
+    aliases:
+      - Cissé
+      - Cisse
+      - Mamady Cissé
+    handles: []
+    ambiguous: false
+  # ── Atacantes ─────────────────────────────────────────────────────────────
+  - slug: cassierra
+    name: Mateo Cassierra
+    position: atacante
+    aliases:
+      - Cassierra
+      - Mateo Cassierra
+    handles: []
+    ambiguous: false
+  - slug: borbas
+    name: Thiago Borbas
+    position: atacante
+    aliases:
+      - Borbas
+      - Thiago Borbas
+    handles: []
+    ambiguous: false
+  - slug: alan-minda
+    name: Alan Minda
+    position: atacante
+    aliases:
+      - Alan Minda
+      - Minda
+    handles: []
+    # D-23: NÃO dar o alias "Alan" a ele — unicidade: pertence ao alan-franco.
+    ambiguous: false
+  - slug: cuello
+    name: Tomás Cuello
+    position: atacante
+    aliases:
+      - Cuello
+      - Tomás Cuello
+      - Tomas Cuello
+    handles: []
+    ambiguous: false
+  - slug: caua-soares
+    name: Cauã Soares
+    position: atacante
+    aliases:
+      - Cauã Soares
+      - Caua Soares
+    handles: []
+    ambiguous: false
+  - slug: dudu
+    name: Eduardo Pereira Rodrigues
+    position: atacante
+    aliases:
+      - Dudu
+    handles: []
+    ambiguous: false
+
+  # ── Comissão técnica (D-36: treinador pontuável) ────────────────────────────
+  # D-36/B (2026-09-21, dono): as palavras genéricas técnico/treinador TAMBÉM
+  # mapeiam o nosso treinador — ambiguous: true (padrão D-20: a flag alerta,
+  # o anotador julga pelo contexto; se o treinador for o do ADVERSÁRIO, o app
+  # oferece sem_classe). O antigo bloco nao_pontuavel "tecnico" foi ABSORVIDO
+  # aqui (as linhas mudam de slug → novos mention_ids na re-extração).
+  - slug: eduardo-dominguez
+    name: Eduardo Dominguez
+    position: tecnico
+    aliases:
+      - Eduardo Dominguez
+      - Barba
+      - técnico
+      - tecnico
+      - treinador
+    handles: []   # never guess a handle (D-22/D-23) — dono não informou
+    ambiguous: true   # genéricos são referencialmente ambíguos (D-20)
+
+# D-21: citado pela torcida, sem nota Sofascore — menção registrada com flag
+# nao_pontuavel=True (conta no funil, não vira score). kind: ex-jogador entrou
+# no freeze D-23 (Hulk/Deyverson/Arana saíram do clube — elenco oficial 2026).
+nao_pontuavel:
+  - slug: arbitro
+    aliases:
+      - árbitro
+      - arbitro
+      - VAR
+      - juiz
+    kind: arbitragem
+  - slug: ronaldinho
+    aliases:
+      - Ronaldinho
+    kind: idolo
+  - slug: cruzeiro
+    aliases:
+      - Cruzeiro
+    kind: rival
+  - slug: ex-hulk
+    aliases:
+      - Hulk
+      - Givanildo
+    kind: ex-jogador   # saiu do clube (elenco oficial 2026 não o lista); corpus tem 4 menções
+  - slug: ex-deyverson
+    aliases:
+      - Deyverson
+      - Deyvinho
+    kind: ex-jogador   # saiu; 1 menção no corpus
+  - slug: ex-arana
+    aliases:
+      - Arana
+      - Guilherme Arana
+      - Guilherme
+    kind: ex-jogador   # saiu; "guilherme" no corpus hoje é referência ao Arana
